@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Angelo Dungo's 2026 goals, milestones and professional development highlights.">
+  <title>Angelo Dungo | 2026 Goals and Milestones</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080d14;
+      --panel: #111821;
+      --panel-2: #151e29;
+      --line: #2a3543;
+      --text: #edf4ff;
+      --muted: #9db0c7;
+      --blue: #58a6ff;
+      --green: #39d353;
+      --violet: #a371f7;
+      --amber: #e3b341;
+      --shadow: 0 16px 38px rgba(0, 0, 0, .28);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 14% 10%, rgba(88, 166, 255, .09), transparent 28rem),
+        radial-gradient(circle at 88% 18%, rgba(163, 113, 247, .08), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font: 15px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--blue); }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      padding: 52px 0 34px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(120deg, rgba(13, 35, 58, .92), rgba(29, 27, 60, .86));
+    }
+    .eyebrow {
+      color: var(--green);
+      font: 700 13px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 8px 0 8px; font-size: clamp(30px, 5vw, 52px); line-height: 1.05; }
+    .lede { max-width: 760px; margin: 0; color: #c3d1e2; font-size: 17px; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(8, 13, 20, .92);
+      backdrop-filter: blur(14px);
+    }
+    nav .wrap { display: flex; gap: 8px; padding: 11px 0; overflow-x: auto; }
+    nav a {
+      flex: 0 0 auto;
+      padding: 7px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: #d7e3f1;
+      text-decoration: none;
+      font: 600 12px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    nav a:hover, nav a:focus-visible { border-color: var(--blue); color: white; }
+
+    main { padding: 28px 0 70px; }
+    section { scroll-margin-top: 74px; margin: 0 0 48px; }
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0; font-size: 24px; }
+    .section-note { color: var(--muted); font: 12px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: linear-gradient(145deg, var(--panel-2), var(--panel));
+      box-shadow: var(--shadow);
+    }
+    .metric { padding: 20px; }
+    .metric span { color: var(--muted); font: 11px ui-monospace, SFMono-Regular, Consolas, monospace; text-transform: uppercase; letter-spacing: .08em; }
+    .metric strong { display: block; margin-top: 5px; font-size: 30px; line-height: 1.1; }
+    .metric p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+
+    .notice {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border: 1px solid #6b5315;
+      border-left: 4px solid var(--amber);
+      border-radius: 10px;
+      background: rgba(72, 52, 8, .26);
+      color: #eadfbf;
+    }
+
+    .goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    details.goal {
+      min-height: 112px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--blue);
+      border-radius: 11px;
+      background: var(--panel);
+    }
+    details.goal[open] { grid-column: span 2; }
+    details summary {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      cursor: pointer;
+      list-style: none;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details h3 { margin: 0; font-size: 16px; }
+    .goal-body { padding: 0 18px 17px; color: #c8d6e7; }
+    .goal-body p { margin: 0 0 8px; }
+    .goal-body ul { margin: 0; padding-left: 20px; }
+    .tag {
+      display: inline-flex;
+      padding: 3px 8px;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      color: var(--green);
+      font: 10px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+    .tag.progress { color: var(--amber); }
+    .tag.planned { color: var(--violet); }
+
+    .timeline { display: grid; gap: 12px; }
+    .milestone {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 20px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--green);
+      border-radius: 11px;
+      background: var(--panel);
+    }
+    .milestone time { color: var(--green); font: 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .milestone h3 { margin: 0 0 4px; font-size: 16px; }
+    .milestone p { margin: 0; color: #c4d2e3; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .chip {
+      padding: 3px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font: 10px ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .development { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .development article { padding: 17px; border-left: 4px solid var(--violet); }
+    .development h3 { margin: 0 0 8px; font-size: 15px; }
+    .development p { margin: 0; color: #c4d2e3; }
+
+    .chart {
+      display: flex;
+      align-items: end;
+      gap: 8px;
+      height: 190px;
+      padding: 20px 14px 10px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: var(--panel);
+    }
+    .bar-item {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 5px;
+      height: 100%;
+      text-align: center;
+    }
+    .bar-value { font: 700 11px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .bar {
+      min-height: 4px;
+      border-radius: 5px 5px 2px 2px;
+      background: linear-gradient(#58a6ff, #1f6feb);
+      box-shadow: 0 0 16px rgba(88, 166, 255, .22);
+    }
+    .bar-label { color: var(--muted); font: 10px ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+    th, td { padding: 13px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--muted); font: 11px ui-monospace, SFMono-Regular, Consolas, monospace; text-transform: uppercase; }
+    td:first-child { color: var(--violet); font-weight: 700; }
+
+    footer {
+      padding: 24px 0 42px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      text-align: center;
+      font: 12px ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    @media (max-width: 900px) {
+      .grid, .development { grid-template-columns: repeat(2, 1fr); }
+      .goals { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 620px) {
+      .grid, .goals, .development { grid-template-columns: 1fr; }
+      details.goal[open] { grid-column: auto; }
+      .milestone { grid-template-columns: 1fr; gap: 6px; }
+      .section-head { align-items: start; flex-direction: column; }
+      .chart { gap: 3px; padding-inline: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">$ gelo-2026-goals</div>
+      <h1>2026 Goals and Milestones</h1>
+      <p class="lede">Evidence-based delivery, platform readiness, operational learning and professional development by Angelo Dungo.</p>
+    </div>
+  </header>
+
+  <nav aria-label="Page sections">
+    <div class="wrap">
+      <a href="#summary">Summary</a>
+      <a href="#goals">Goals</a>
+      <a href="#milestones">Milestones</a>
+      <a href="#development">Development</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#automation">Automation</a>
+      <a href="#ai">AI Usage</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="summary">
+      <div class="section-head">
+        <h2>2026 summary</h2>
+        <span class="section-note">Reviewed December 2026</span>
+      </div>
+      <div class="grid">
+        <article class="card metric">
+          <span>Retained goals</span>
+          <strong>9</strong>
+          <p>Each goal has a defensible, evidence-based progress statement.</p>
+        </article>
+        <article class="card metric">
+          <span>Completed work items</span>
+          <strong>211</strong>
+          <p>Closed delivery and operational work recorded across 2026.</p>
+        </article>
+        <article class="card metric">
+          <span>Automation-related items</span>
+          <strong>21</strong>
+          <p>Provisioning, onboarding and operational automation work.</p>
+        </article>
+        <article class="card metric">
+          <span>Reusable outputs</span>
+          <strong>6+</strong>
+          <p>Runbooks, diagnostics, scripts, plans and decision-support packages.</p>
+        </article>
+      </div>
+      <div class="notice">
+        A business timeline change deferred the target platform release. Release-dependent production sign-off, full disaster-recovery execution and legacy-platform decommissioning therefore remained readiness work rather than completed implementation.
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="section-head">
+        <h2>Annual performance goals</h2>
+        <span class="section-note">Select a goal to view evidence</span>
+      </div>
+      <div class="goals">
+        <details class="goal" open>
+          <summary><h3>Apply Kubernetes Skills in Platform Support</h3><span class="tag">Applied</span></summary>
+          <div class="goal-body">
+            <p>Applied Kubernetes learning to operational support and reusable diagnostic tooling.</p>
+            <ul>
+              <li>Investigated deployments, pods, rollouts, events, probes and resource usage.</li>
+              <li>Built a localhost-only, read-only diagnostic dashboard.</li>
+              <li>Created a scoped Kubernetes and observability RCA workflow.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Production Deployment Readiness</h3><span class="tag planned">Schedule dependent</span></summary>
+          <div class="goal-body">
+            <p>Documented environments, dependencies, pipelines, quality gates and rollback safeguards for future release approval.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Platform Observability</h3><span class="tag progress">In progress</span></summary>
+          <div class="goal-body">
+            <p>Established repeatable investigation practices using Kubernetes evidence, logs, APM signals and explicit evidence-gap reporting.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Cost-Aware Azure and Tooling Decisions</h3><span class="tag">Strong evidence</span></summary>
+          <div class="goal-body">
+            <p>Produced historical cloud-cost, inventory and utilization evidence with owner-ready optimization options and safeguards.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Disaster-Recovery Readiness</h3><span class="tag planned">Planning complete</span></summary>
+          <div class="goal-body">
+            <p>Defined production inventory, dependency, recovery-coverage and backup-policy reviews while keeping future drill execution clearly separate.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Transition-Safe Automation</h3><span class="tag progress">In progress</span></summary>
+          <div class="goal-body">
+            <p>Reduced repetitive evidence collection and onboarding work without bypassing approvals or external-system save controls.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Transition Documentation</h3><span class="tag">Strong evidence</span></summary>
+          <div class="goal-body">
+            <p>Consolidated environment, architecture, pipeline, RCA, recovery and scaling knowledge into reusable support references.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Legacy Platform Decommission Readiness</h3><span class="tag planned">Schedule dependent</span></summary>
+          <div class="goal-body">
+            <p>Prepared dependency and operational evidence required for safe decommissioning after release and migration approval.</p>
+          </div>
+        </details>
+        <details class="goal">
+          <summary><h3>Stable Platform Transition</h3><span class="tag progress">Ongoing support</span></summary>
+          <div class="goal-body">
+            <p>Maintained current-platform stability while improving readiness for the replacement platform and adapting to business schedule changes.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="milestones">
+      <div class="section-head">
+        <h2>2026 milestones</h2>
+        <span class="section-note">Delivery, learning, automation and operational readiness</span>
+      </div>
+      <div class="timeline">
+        <article class="milestone">
+          <time>2026</time>
+          <div>
+            <h3>Kubernetes diagnostic dashboard and RCA workflow</h3>
+            <p>Delivered a read-only diagnostic application for scoped cluster, environment and namespace investigation with exportable findings and approval-aware recommendations.</p>
+            <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Observability</span><span class="chip">RCA</span><span class="chip">Safety controls</span></div>
+          </div>
+        </article>
+        <article class="milestone">
+          <time>2026</time>
+          <div>
+            <h3>Cloud cost baseline and optimization assessment</h3>
+            <p>Built historical cost, resource inventory and utilization evidence, then documented decision options without presenting recommendations as implemented savings.</p>
+            <div class="chips"><span class="chip">Azure</span><span class="chip">Cost management</span><span class="chip">FinOps</span></div>
+          </div>
+        </article>
+        <article class="milestone">
+          <time>2026</time>
+          <div>
+            <h3>Disaster-recovery exercise support</h3>
+            <p>Supported failover and restoration activities, documented results and captured post-failover findings for future exercises.</p>
+            <div class="chips"><span class="chip">DR</span><span class="chip">Traffic routing</span><span class="chip">Validation</span></div>
+          </div>
+        </article>
+        <article class="milestone">
+          <time>2026</time>
+          <div>
+            <h3>Workload-identity database remediation</h3>
+            <p>Identified the workload identity and validated the database access required by an integration service, resolving a deployment blocker.</p>
+            <div class="chips"><span class="chip">Managed identity</span><span class="chip">Azure SQL</span><span class="chip">Kubernetes</span></div>
+          </div>
+        </article>
+        <article class="milestone">
+          <time>Ongoing</time>
+          <div>
+            <h3>Onboarding and provisioning automation</h3>
+            <p>Developed preflight and guided onboarding support while preserving manual approval and save steps for external changes.</p>
+            <div class="chips"><span class="chip">Automation</span><span class="chip">Provisioning</span><span class="chip">Human approval</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="development">
+      <div class="section-head">
+        <h2>Professional development</h2>
+        <span class="section-note">Evidence-backed learning and practical application</span>
+      </div>
+      <div class="development">
+        <article class="card">
+          <h3>CKAD certification goal</h3>
+          <p>Certification was not completed in 2026. Practical Kubernetes skills were applied to live support and operational tooling.</p>
+        </article>
+        <article class="card">
+          <h3>Kubernetes diagnostics</h3>
+          <p>Applied learning covering pods, deployments, rollouts, events, probes, endpoints, resources and scoped log investigation.</p>
+        </article>
+        <article class="card">
+          <h3>Azure cost analysis</h3>
+          <p>Developed practical Cost Management, inventory and utilization-analysis capability through a platform assessment.</p>
+        </article>
+        <article class="card">
+          <h3>Observability-supported RCA</h3>
+          <p>Developed a structured workflow combining Kubernetes evidence with logs, APM signals and evidence-gap reporting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="delivery">
+      <div class="section-head">
+        <h2>Completed delivery work</h2>
+        <span class="section-note">Monthly aggregate only; internal work-item details intentionally omitted</span>
+      </div>
+      <div class="chart" role="img" aria-label="Monthly completed work items: January 6, February 4, March 5, April 9, May 10, June 13, July 34, August 30, September 22, October 39, November 22, December 17.">
+        <div class="bar-item"><span class="bar-value">6</span><span class="bar" style="height:15%"></span><span class="bar-label">Jan</span></div>
+        <div class="bar-item"><span class="bar-value">4</span><span class="bar" style="height:10%"></span><span class="bar-label">Feb</span></div>
+        <div class="bar-item"><span class="bar-value">5</span><span class="bar" style="height:13%"></span><span class="bar-label">Mar</span></div>
+        <div class="bar-item"><span class="bar-value">9</span><span class="bar" style="height:23%"></span><span class="bar-label">Apr</span></div>
+        <div class="bar-item"><span class="bar-value">10</span><span class="bar" style="height:26%"></span><span class="bar-label">May</span></div>
+        <div class="bar-item"><span class="bar-value">13</span><span class="bar" style="height:33%"></span><span class="bar-label">Jun</span></div>
+        <div class="bar-item"><span class="bar-value">34</span><span class="bar" style="height:87%"></span><span class="bar-label">Jul</span></div>
+        <div class="bar-item"><span class="bar-value">30</span><span class="bar" style="height:77%"></span><span class="bar-label">Aug</span></div>
+        <div class="bar-item"><span class="bar-value">22</span><span class="bar" style="height:56%"></span><span class="bar-label">Sep</span></div>
+        <div class="bar-item"><span class="bar-value">39</span><span class="bar" style="height:100%"></span><span class="bar-label">Oct</span></div>
+        <div class="bar-item"><span class="bar-value">22</span><span class="bar" style="height:56%"></span><span class="bar-label">Nov</span></div>
+        <div class="bar-item"><span class="bar-value">17</span><span class="bar" style="height:44%"></span><span class="bar-label">Dec</span></div>
+      </div>
+    </section>
+
+    <section id="automation">
+      <div class="section-head">
+        <h2>Automation and operational work</h2>
+        <span class="section-note">Public-safe summary of 21 related work items</span>
+      </div>
+      <table>
+        <thead><tr><th>Area</th><th>Outcome</th></tr></thead>
+        <tbody>
+          <tr><td>Provisioning</td><td>Supported repeatable client and environment provisioning activities.</td></tr>
+          <tr><td>Configuration</td><td>Investigated application settings, access and deployment prerequisites.</td></tr>
+          <tr><td>Database operations</td><td>Supported controlled data and credential-maintenance activities.</td></tr>
+          <tr><td>Preflight automation</td><td>Developed guided checks that retain manual approval before external changes.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="ai">
+      <div class="section-head">
+        <h2>AI usage and work completed</h2>
+        <span class="section-note">AI-assisted evidence gathering, analysis and delivery</span>
+      </div>
+      <table>
+        <thead><tr><th>Area</th><th>Work supported with AI</th></tr></thead>
+        <tbody>
+          <tr><td>Kubernetes and observability</td><td>Built diagnostic tooling, structured RCA workflows, scoped queries and exportable reports.</td></tr>
+          <tr><td>Cloud cost analysis</td><td>Collected and reconciled cost history, inventory and utilization evidence, then produced guarded decision options.</td></tr>
+          <tr><td>Pipeline support</td><td>Investigated deployment failures, traced configuration ownership and validated targeted fixes and rollback approaches.</td></tr>
+          <tr><td>Recovery readiness</td><td>Interpreted control evidence, separated format changes from infrastructure changes and documented recovery findings.</td></tr>
+          <tr><td>Automation</td><td>Developed onboarding preflight and guided operational steps while retaining human approval controls.</td></tr>
+          <tr><td>Performance documentation</td><td>Consolidated technical evidence into performance comments, milestones and this public-safe portfolio.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Angelo Dungo · 2026 performance milestone portfolio · Internal identifiers and confidential links intentionally excluded</div>
+  </footer>
+</body>
+</html>
