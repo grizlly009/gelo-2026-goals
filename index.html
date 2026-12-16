@@ -852,7 +852,7 @@
         <div class="ticket-count" id="ticket-count"></div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>ID</th><th>Title</th><th>Type</th><th>Project</th><th>Closed</th></tr></thead>
+            <thead><tr><th>ID</th><th>Public title</th><th>Type</th><th>Project</th><th>Closed</th></tr></thead>
             <tbody id="ticket-table"></tbody>
           </table>
         </div>
@@ -862,19 +862,14 @@
 
       <section id="ms-sda" class="panel">
         <h2>SDA provisioning tickets</h2>
-        <p class="sub">Public-safe summary of SDA provisioning, onboarding and related automation work.</p>
+        <p class="sub">SDA provisioning, access, configuration and operational work completed during 2026.</p>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Area</th><th>Work completed</th><th>Status / safeguard</th></tr></thead>
-            <tbody>
-              <tr><td>Provisioning</td><td>Supported repeatable client and environment provisioning activities.</td><td>Ongoing initiative; owner approval retained</td></tr>
-              <tr><td>Configuration</td><td>Investigated application settings, access and deployment prerequisites.</td><td>No unapproved external changes</td></tr>
-              <tr><td>Database operations</td><td>Supported controlled data and credential-maintenance activities.</td><td>Credential values excluded from evidence</td></tr>
-              <tr><td>Preflight automation</td><td>Developed guided checks that identify missing inputs before execution.</td><td>Manual save and publish steps preserved</td></tr>
-            </tbody>
+            <thead><tr><th>ID</th><th>Public title</th><th>Type</th><th>Project</th><th>Closed</th></tr></thead>
+            <tbody id="sda-ticket-table"></tbody>
           </table>
         </div>
-        <p class="note">The retained evidence contains 21 automation-related items. Individual internal ticket details are not published.</p>
+        <p class="note">Linked IDs open the authenticated Azure DevOps records. Public titles are sanitized to avoid exposing client names, server names and other confidential operational details.</p>
       </section>
 
       <section id="ms-ai" class="panel">
@@ -901,6 +896,7 @@
   <footer>Angelo Dungo · 2026 performance portfolio · Ticket titles and confidential content intentionally excluded</footer>
 
   <script src="tickets.js"></script>
+  <script src="sda.js"></script>
   <script>
     (() => {
       const buttons = document.querySelectorAll(".view-tabs button");
@@ -1022,6 +1018,31 @@
         renderTickets();
       });
       renderTickets();
+
+      const sdaTickets = Array.isArray(window.GELO_SDA_TICKETS) ? window.GELO_SDA_TICKETS : [];
+      const sdaTable = document.getElementById("sda-ticket-table");
+      sdaTickets.forEach(ticket => {
+        const row = document.createElement("tr");
+        const idCell = document.createElement("td");
+        const link = document.createElement("a");
+        link.className = "ticket-link";
+        link.href = `https://dev.azure.com/wtwdst/_workitems/edit/${ticket.id}`;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = ticket.id;
+        idCell.append(link);
+
+        const titleCell = document.createElement("td");
+        titleCell.textContent = ticket.title;
+        const typeCell = document.createElement("td");
+        typeCell.textContent = ticket.type;
+        const projectCell = document.createElement("td");
+        projectCell.textContent = ticket.project;
+        const dateCell = document.createElement("td");
+        dateCell.textContent = ticket.closed;
+        row.append(idCell, titleCell, typeCell, projectCell, dateCell);
+        sdaTable.append(row);
+      });
 
       if (location.hash.startsWith("#milestones") || location.hash.startsWith("#ms-")) {
         showView("milestones", false);

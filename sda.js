@@ -1,0 +1,23 @@
+window.GELO_SDA_TICKETS=[
+  {id:214257,title:"SDA repository access",type:"User Story",project:"HRPortal",closed:"2026-10-12"},
+  {id:222829,title:"SDA site provisioning - North America production",type:"Request",project:"EmbarkTriage",closed:"2026-08-25"},
+  {id:218256,title:"SDA site provisioning - EMEA production",type:"Request",project:"EmbarkTriage",closed:"2026-08-25"},
+  {id:215850,title:"SDA site provisioning - North America production",type:"Request",project:"EmbarkTriage",closed:"2026-08-25"},
+  {id:242213,title:"SDA application configuration update",type:"User Story",project:"HRPortal",closed:"2026-08-20"},
+  {id:208306,title:"SDA site provisioning - EMEA production",type:"Request",project:"EmbarkTriage",closed:"2026-08-10"},
+  {id:198551,title:"SDA site provisioning - North America production",type:"Request",project:"EmbarkTriage",closed:"2026-08-10"},
+  {id:189992,title:"SDA site provisioning - North America production",type:"Request",project:"EmbarkTriage",closed:"2026-08-10"},
+  {id:231500,title:"SDA client configuration review",type:"User Story",project:"HRPortal",closed:"2026-07-23"},
+  {id:216784,title:"SDA database credential rotation",type:"Request",project:"EmbarkTriage",closed:"2026-07-09"},
+  {id:216790,title:"SDA database credential rotation",type:"Request",project:"EmbarkTriage",closed:"2026-07-09"},
+  {id:216792,title:"SDA database credential rotation",type:"Request",project:"EmbarkTriage",closed:"2026-07-09"},
+  {id:220126,title:"SDA test-data update",type:"User Story",project:"HRPortal",closed:"2026-06-04"},
+  {id:216437,title:"SDA operational log access",type:"User Story",project:"HRPortal",closed:"2026-05-18"},
+  {id:212092,title:"SDA database credential rotation",type:"Request",project:"EmbarkTriage",closed:"2026-05-15"},
+  {id:211616,title:"SDA server administration access",type:"Request",project:"EmbarkTriage",closed:"2026-05-12"},
+  {id:208342,title:"SDA database credential rotation",type:"Request",project:"EmbarkTriage",closed:"2026-04-22"},
+  {id:210202,title:"SDA batch-process connectivity investigation",type:"Issue",project:"HRPortal",closed:"2026-04-20"},
+  {id:206950,title:"SDA authentication configuration request",type:"Request",project:"EmbarkTriage",closed:"2026-04-01"},
+  {id:205984,title:"SDA test-data update",type:"User Story",project:"HRPortal",closed:"2026-03-26"},
+  {id:205454,title:"SDA test-data update",type:"User Story",project:"HRPortal",closed:"2026-03-24"}
+];
