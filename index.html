@@ -848,39 +848,39 @@
 
       <section id="ms-ai" class="panel">
         <h2>AI usage and work completed</h2>
-        <p class="sub">GitHub Copilot CLI sessions from June 3 to December 1, 2026, grouped by the work they supported.</p>
+        <p class="sub">GitHub Copilot CLI activity recorded from June 3 to December 16, 2026, grouped by the platform work it supported.</p>
         <div class="milestone-kpis ai-metrics" aria-label="AI usage summary">
-          <article class="kpi blue"><strong>137</strong><span>Sessions</span></article>
-          <article class="kpi violet"><strong>3.4k + 1.8k + 0.6k</strong><span>API calls (~5.9k)</span></article>
-          <article class="kpi green"><strong>~502M</strong><span>Input tokens</span></article>
-          <article class="kpi violet"><strong>~3.3M</strong><span>Output tokens</span></article>
+          <article class="kpi blue"><strong>68</strong><span>Recorded sessions</span></article>
+          <article class="kpi violet"><strong>7,206</strong><span>API calls across 6 models</span></article>
+          <article class="kpi green"><strong>~899M</strong><span>Input tokens</span></article>
+          <article class="kpi violet"><strong>~3.22M</strong><span>Output tokens</span></article>
         </div>
         <div class="bars" aria-label="Copilot CLI sessions by month">
-          <div><b>19</b><i style="height:51%"></i><span>Jun</span></div>
-          <div><b>37</b><i style="height:100%"></i><span>Jul</span></div>
-          <div><b>27</b><i style="height:73%"></i><span>Aug</span></div>
-          <div><b>19</b><i style="height:51%"></i><span>Sep</span></div>
-          <div><b>13</b><i style="height:35%"></i><span>Oct</span></div>
-          <div><b>20</b><i style="height:54%"></i><span>Nov</span></div>
-          <div><b>2</b><i style="height:5%"></i><span>Dec</span></div>
+          <div><b>19</b><i style="height:86%"></i><span>Jun</span></div>
+          <div><b>11</b><i style="height:50%"></i><span>Jul</span></div>
+          <div><b>11</b><i style="height:50%"></i><span>Aug</span></div>
+          <div><b>22</b><i style="height:100%"></i><span>Sep</span></div>
+          <div><b>2</b><i style="height:9%"></i><span>Oct</span></div>
+          <div><b>2</b><i style="height:9%"></i><span>Nov</span></div>
+          <div><b>1</b><i style="height:5%"></i><span>Dec</span></div>
         </div>
         <div class="table-wrap">
           <table class="ai-work-table">
             <thead><tr><th>Area</th><th>Work and tasks completed with AI</th></tr></thead>
             <tbody>
-              <tr><td>Disaster recovery &amp; IaC</td><td>Developed the Azure disaster-recovery plan with Terraform; prepared DR environments for OneEmbark and Embark UAT; reviewed access and permissions for the supporting IaC repositories.</td></tr>
-              <tr><td>Networking &amp; edge</td><td>Assessed Azure CDN replacement options and the CDN-to-Front Door approach; reviewed ingress routing, AKS service exposure and OneEmbark endpoint mappings.</td></tr>
-              <tr><td>Pipelines &amp; release troubleshooting</td><td>Investigated build, release and Helm deployment failures; analyzed Azure SQL deployment errors and gateway timeouts; supported pipeline-stage updates, service connections and credential rotation.</td></tr>
-              <tr><td>Automation &amp; scripting</td><td>Created support for Octopus redeployment, tenant variables, evidence reports, automated testing pipelines and SQL password-rotation workflows.</td></tr>
-              <tr><td>Monitoring &amp; observability</td><td>Built Datadog monitors, dashboards, notebooks and runbooks; developed a OneEmbark Kubernetes RCA workflow and supported scoped APM and log investigations.</td></tr>
-              <tr><td>AI tooling &amp; MCP</td><td>Configured Azure DevOps, Octopus Deploy, Draw.io and Datadog MCP integrations; created reusable Copilot instructions, skills and agent-assisted operational workflows.</td></tr>
+              <tr><td>Embark Standard delivery &amp; support</td><td>Supported deployment preparation and validation, investigated application and platform errors, and produced evidence-backed remediation and operational follow-up.</td></tr>
+              <tr><td>SDA provisioning &amp; gMSA migration</td><td>Reconciled client onboarding work, supported SDA deployment and configuration, tracked provisioning tickets, and documented contributions across multiple gMSA migration batches.</td></tr>
+              <tr><td>Disaster recovery &amp; infrastructure</td><td>Prepared and reviewed Embark recovery evidence, failover and restoration activities, Terraform resources, environment dependencies and access requirements.</td></tr>
+              <tr><td>Kubernetes &amp; observability</td><td>Investigated AKS workloads using deployments, pods, events, probes, logs and metrics; built reusable Kubernetes and Datadog RCA workflows and diagnostic tooling.</td></tr>
+              <tr><td>Pipelines &amp; release troubleshooting</td><td>Investigated Azure DevOps, Helm and Octopus deployment failures, service connections, SQL deployment errors, credentials and release-stage issues.</td></tr>
+              <tr><td>Azure governance, SOC 2 &amp; cost analysis</td><td>Interpreted Azure boundary-protection evidence, reconciled SOC 2 report differences, collected cost history and produced guarded optimization recommendations.</td></tr>
+              <tr><td>Automation, MCP &amp; reusable tooling</td><td>Configured approved MCP integrations and created scripts, skills, runbooks, dashboards and guided workflows for repeatable operational support.</td></tr>
               <tr><td>Issue resolution &amp; timely response</td><td>Used Copilot and approved integrations to accelerate evidence gathering, troubleshoot incidents and deployment issues, prepare clear responses and provide timely, owner-ready next steps.</td></tr>
-              <tr><td>Documentation &amp; diagrams</td><td>Produced architecture diagrams, runbooks, goal plans, a shareable goals tracker and evidence-backed performance documentation.</td></tr>
-              <tr><td>Ticket work &amp; access reviews</td><td>Reviewed and updated Azure DevOps and RCA tickets; supported access requests, legacy-account audits, certificate renewal, staging processes and role reviews.</td></tr>
+              <tr><td>Documentation, tickets &amp; goals</td><td>Created architecture diagrams, support references, incident and RCA tickets, performance-goal evidence and the public goals portfolio.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="note">Token counts represent model input and output totals across the recorded sessions. Tools included GitHub Copilot CLI with approved Azure, Azure DevOps, Octopus Deploy, Draw.io and Datadog MCP integrations.</p>
+        <p class="note">Session counts come from locally retained Copilot CLI history from June 3 to December 16. API and token totals come from locally recorded model-usage events available from July 22 to December 16. Tools included approved Azure, Azure DevOps, Octopus Deploy, GitHub, Atlassian, TeamCity, Terraform and Datadog integrations.</p>
       </section>
     </div>
   </main>
