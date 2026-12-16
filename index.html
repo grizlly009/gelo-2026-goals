@@ -465,6 +465,18 @@
       box-shadow: 0 0 12px #58a6ff33;
       transform-origin: bottom;
     }
+    .ai-bars { align-items: stretch; }
+    .ai-bars div {
+      display: grid;
+      grid-template-rows: 18px minmax(0, 1fr) 18px;
+      height: 100%;
+    }
+    .ai-bars b,
+    .ai-bars span { align-self: end; }
+    .ai-bars i {
+      align-self: end;
+      width: 100%;
+    }
     .ai-metrics .kpi { padding: 18px; }
     .ai-metrics .kpi strong { font-size: 30px; }
     .ai-metrics .kpi span { display: block; margin-top: 8px; }
@@ -855,7 +867,7 @@
           <article class="kpi green"><strong>~899M</strong><span>Input tokens</span></article>
           <article class="kpi violet"><strong>~3.22M</strong><span>Output tokens</span></article>
         </div>
-        <div class="bars" aria-label="Copilot CLI sessions by month">
+        <div class="bars ai-bars" aria-label="Copilot CLI sessions by month">
           <div><b>19</b><i style="height:86%"></i><span>Jun</span></div>
           <div><b>11</b><i style="height:50%"></i><span>Jul</span></div>
           <div><b>11</b><i style="height:50%"></i><span>Aug</span></div>
