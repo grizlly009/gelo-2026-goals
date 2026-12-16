@@ -2,7 +2,7 @@
 
 A public-safe, static portfolio of Angelo Dungo's 2026 performance goals, success criteria, milestones, delivery summary and professional development.
 
-The site publishes linked Azure DevOps work-item IDs with type, project and closed date. SDA records also include sanitized public titles. Exact internal titles, confidential content, private documentation and local file paths remain excluded.
+The site publishes linked Azure DevOps work-item IDs with type, project and closed date. SDA records also include sanitized public titles, current status and last-activity date. Exact internal titles, confidential content, private documentation and local file paths remain excluded.
 
 ## Local preview
 

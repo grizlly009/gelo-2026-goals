@@ -798,7 +798,7 @@
       <section class="milestone-kpis" aria-label="Milestone summary">
         <article class="kpi blue"><h2>Active certifications</h2><strong>1</strong><span>Microsoft credential verified</span></article>
         <article class="kpi green"><h2>Completed work items</h2><strong>212</strong><span>Each ID links to Azure DevOps</span></article>
-        <article class="kpi amber"><h2>SDA / automation items</h2><strong>21</strong><span>Provisioning and operational support</span></article>
+        <article class="kpi amber"><h2>SDA / automation items</h2><strong>28</strong><span>Provisioning, migration and operational support</span></article>
         <article class="kpi blue"><h2>Reusable outputs</h2><strong>6+</strong><span>Tools, runbooks and decision packages</span></article>
       </section>
 
@@ -862,10 +862,10 @@
 
       <section id="ms-sda" class="panel">
         <h2>SDA provisioning / support tickets</h2>
-        <p class="sub">SDA provisioning, access, configuration and operational work completed during 2026.</p>
+        <p class="sub">SDA provisioning, migration, access, configuration and operational work tracked during 2026.</p>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>ID</th><th>Public title</th><th>Type</th><th>Project</th><th>Closed</th></tr></thead>
+            <thead><tr><th>ID</th><th>Public title</th><th>Type</th><th>Project</th><th>Status</th><th>Last activity</th></tr></thead>
             <tbody id="sda-ticket-table"></tbody>
           </table>
         </div>
@@ -1038,9 +1038,11 @@
         typeCell.textContent = ticket.type;
         const projectCell = document.createElement("td");
         projectCell.textContent = ticket.project;
+        const statusCell = document.createElement("td");
+        statusCell.textContent = ticket.status;
         const dateCell = document.createElement("td");
-        dateCell.textContent = ticket.closed;
-        row.append(idCell, titleCell, typeCell, projectCell, dateCell);
+        dateCell.textContent = ticket.date;
+        row.append(idCell, titleCell, typeCell, projectCell, statusCell, dateCell);
         sdaTable.append(row);
       });
 
