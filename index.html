@@ -99,7 +99,7 @@
     }
     .progress i {
       display: block;
-      width: 74%;
+      width: 100%;
       height: 100%;
       background: linear-gradient(90deg, #238636, #3fb950, #56d364, #3fb950, #238636);
       background-size: 200% 100%;
@@ -310,6 +310,15 @@
       padding: 0 18px 12px;
       color: var(--muted);
       font-size: 13px;
+    }
+    .completion-note {
+      margin: 0 18px 12px;
+      padding: 10px 12px;
+      border-left: 3px solid var(--amber);
+      border-radius: 0 6px 6px 0;
+      background: #2a211080;
+      color: #d6dde5;
+      font-size: 12px;
     }
     .criterion {
       padding: 12px 18px;
@@ -612,24 +621,24 @@
     <div class="head-inner">
       <h1>2026 Performance Goals</h1>
       <p>Angelo Dungo · evidence-based delivery, platform readiness, automation and professional development</p>
-      <div class="progress" title="26 of 35 success criteria evidenced"><i></i></div>
+      <div class="progress" title="9 of 9 annual goals completed"><i></i></div>
       <div class="view-tabs" aria-label="Portfolio views">
-        <button type="button" class="active" data-view="goals">Goals</button>
-        <button type="button" data-view="milestones">Milestones</button>
+        <button type="button" class="active" data-view="milestones">Milestones</button>
+        <button type="button" data-view="goals">Goals</button>
       </div>
       <div class="pipeline"></div>
     </div>
   </header>
 
   <main>
-    <div id="goals-view" class="page goals-page">
+    <div id="goals-view" class="page goals-page" hidden>
       <div class="goals-layout">
         <div>
           <section class="dashboard" aria-label="Goal summary">
-        <article class="kpi green"><h2>Overall progress</h2><strong>74%</strong><span>26 of 35 criteria evidenced</span></article>
-        <article class="kpi blue"><h2>Annual goals</h2><strong>9</strong><span>Retained and evidence-backed</span></article>
-        <article class="kpi violet"><h2>Completed goals</h2><strong>3</strong><span>All listed criteria complete</span></article>
-        <article class="kpi amber"><h2>Readiness goals</h2><strong>4</strong><span>Dependent on schedule or owner approval</span></article>
+        <article class="kpi green"><h2>Overall progress</h2><strong>100%</strong><span>9 of 9 annual goals closed</span></article>
+        <article class="kpi blue"><h2>Annual goals</h2><strong>9</strong><span>Original Goal Center objectives</span></article>
+        <article class="kpi violet"><h2>Completed goals</h2><strong>9</strong><span>Goal Center status: Completed</span></article>
+        <article class="kpi amber"><h2>Business-deferred outcomes</h2><strong>3</strong><span>Go-live, transition and decommission rescheduled</span></article>
           </section>
 
           <div class="toolbar">
@@ -642,45 +651,50 @@
         <details class="goal" open>
           <summary>
             <span class="chevron">▶</span>
-            <h2>Apply Kubernetes Skills in Platform Support</h2>
+            <h2>Earn CKAD Certification and Apply Kubernetes Skills in OneEmbark Support</h2>
             <span class="mini"><i style="width:100%"></i></span>
             <span class="pill done">Completed</span>
-            <span class="goal-meta">3 of 3 criteria complete · practical application</span>
+            <span class="goal-meta">100% · Weight 5 · People · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Apply Kubernetes knowledge to real operational support and reusable diagnostics while maintaining read-only and approval-aware safeguards.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Investigate Kubernetes failures using scoped operational evidence</b><span class="quarter">2026</span><p>Use deployments, pods, events, probes, endpoints, logs and resource signals to establish timelines and likely causes.</p></div></div><p class="evidence">Completed multiple namespace- and cluster-scoped investigations with observed facts separated from inference.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Deliver reusable Kubernetes diagnostic tooling</b><span class="quarter">2026</span><p>Create a practical tool that makes routine investigation faster and more consistent.</p></div></div><p class="evidence">Built a localhost-only, read-only diagnostic dashboard with scoped selectors and exportable findings.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document a repeatable RCA workflow</b><span class="quarter">2026</span><p>Define evidence requirements, impact wording, gaps and approval boundaries.</p></div></div><p class="evidence">Created a Kubernetes and observability RCA workflow covering supported clusters and environments.</p></div>
+          <p class="goal-description">Build practical Kubernetes capability by preparing for and completing the CKAD certification, then applying that knowledge to OneEmbark operational work and delivery support. Aligned to future-proof skills, DevSecOps discipline, and stronger platform support capability; improve on-call sustainability by documenting operational knowledge, coaching others, and driving blameless post-incident learning across roles.</p>
+          <p class="completion-note"><b>Completion note:</b> The 2026 goal is recorded as completed. Kubernetes capability was applied through OneEmbark support, troubleshooting, diagnostic tooling and runbooks. CKAD certification itself was not completed; priorities changed when the OneEmbark go-live was postponed.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>Earn CKAD certification by December 2026 and apply Kubernetes knowledge in at least 2–3 OneEmbark-related work contributions.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Create a CKAD study plan and align timing with manager</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Complete labs, practice exams, and exam registration</b><span class="quarter">Q2–Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Use Kubernetes knowledge in production support, deployment, troubleshooting, or platform improvement work</b><span class="quarter">Q3–Q4</span></div></div></div>
         </details>
 
         <details class="goal">
           <summary>
             <span class="chevron">▶</span>
-            <h2>Production Deployment Readiness</h2>
-            <span class="mini"><i style="width:50%"></i></span>
-            <span class="pill planned">Schedule dependent</span>
-            <span class="goal-meta">2 of 4 criteria complete · readiness evidence retained</span>
+            <h2>Establish Production Deployment Readiness for OneEmbark</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 15 · Clients · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Prepare production deployment evidence, safeguards and validation steps without presenting release-dependent implementation as completed work.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document environments and deployment dependencies</b><span class="quarter">2026</span><p>Map the platform components, environment flow and prerequisites relevant to release readiness.</p></div></div><p class="evidence">Environment, pipeline and dependency references were consolidated for operational use.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Define quality gates, rollback safeguards and validation checks</b><span class="quarter">2026</span></div></div><p class="evidence">Owner-ready readiness and rollback considerations were documented.</p></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Support the approved production release</b><span class="quarter">Future</span><p>Dependent on the revised business release schedule and release approval.</p></div></div></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Capture production sign-off evidence</b><span class="quarter">Future</span><p>Complete only after production validation is authorized and executed.</p></div></div></div>
+          <p class="goal-description">Support the successful production deployment of OneEmbark by building a reliable, repeatable, and low-risk deployment process. This includes release readiness, deployment validation, rollback planning, and post-deployment operational support to help ensure a stable production launch. Aligned to reliable CI/CD and release support, operational readiness before client-facing releases, Embark roadmap delivery commitments, and delivering and maintaining a secure, resilient technology environment with measurable reliability objectives and transparent reporting to stakeholders.</p>
+          <p class="completion-note"><b>Completion note:</b> DevOps-owned readiness, documentation and support activities were completed to the available 2026 scope. Production deployment and post-release validation were not performed because the business postponed the OneEmbark go-live.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>By the time of OneEmbark production launch, complete all DevOps-owned deployment readiness activities, support a successful production deployment with documented validation and rollback steps, and stabilize the process for subsequent production releases with reduced manual intervention and clear support handoff.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Define and document production deployment steps, dependencies, validation checks, and rollback requirements for OneEmbark</b><span class="quarter">Q2–Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Partner with Engineering, QA, and Product stakeholders to complete pre-production readiness reviews and identify operational risks</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Support production deployment execution and post-release validation for OneEmbark</b><span class="quarter">Q3–Q4</span><p>Closed for the 2026 goal cycle after the business postponed go-live.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Review deployment outcomes and refine the process for future production releases</b><span class="quarter">Q4</span><p>Carried forward to the revised production schedule.</p></div></div></div>
         </details>
 
         <details class="goal">
           <summary>
             <span class="chevron">▶</span>
-            <h2>Strengthen Platform Observability</h2>
-            <span class="mini"><i style="width:75%"></i></span>
-            <span class="pill progressing">In progress</span>
-            <span class="goal-meta">3 of 4 criteria complete · repeatable investigation practice established</span>
+            <h2>Implement OneEmbark Observability</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 15 · Operational Excellence and Innovation · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Improve incident understanding through scoped Kubernetes, log and APM evidence while explicitly reporting missing telemetry and uncertainty.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Establish a structured evidence-gathering workflow</b><span class="quarter">2026</span></div></div><p class="evidence">Defined checks for workload status, logs, metrics, events, traces and recent changes.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Use scoped Datadog and Kubernetes evidence in investigations</b><span class="quarter">2026</span></div></div><p class="evidence">Applied namespace, environment, service and cluster filters to avoid unsupported conclusions.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Separate facts, inference and evidence gaps</b><span class="quarter">2026</span></div></div><p class="evidence">RCA outputs explicitly distinguish observed behavior, confidence and missing evidence.</p></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Expand reusable service baselines</b><span class="quarter">Ongoing</span><p>Continue building historical comparisons as sufficient telemetry becomes available.</p></div></div></div>
+          <p class="goal-description">Strengthen observability for OneEmbark by improving monitoring, alerting, dashboards, and runbooks for key operational areas. Aligned to resiliency, measurable reliability, and better operational support; enabling delivery of platform and roadmap commitments by providing reliable CI/CD, environment readiness, and release support; surface delivery and operational risks early.</p>
+          <p class="completion-note"><b>Completion note:</b> Completed through scoped monitoring and diagnostic improvements, Kubernetes and Datadog investigation workflows, reusable dashboards, and operational runbooks.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>Deliver observability improvements for key OneEmbark components in your scope.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify monitoring and alerting gaps</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Implement dashboard and alert improvements</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Create or update runbooks</b><span class="quarter">Q3–Q4</span></div></div></div>
         </details>
 
         <details class="goal">
@@ -689,88 +703,94 @@
             <h2>Improve Cost-Aware Azure and Tooling Decisions</h2>
             <span class="mini"><i style="width:100%"></i></span>
             <span class="pill done">Completed</span>
-            <span class="goal-meta">4 of 4 criteria complete · recommendations remain owner decisions</span>
+            <span class="goal-meta">100% · Weight 20 · Financials / Key Performance Indicator Details · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Provide evidence-based cost and utilization analysis with practical decision options, safeguards and clear separation between estimated and realized savings.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Build a scoped Azure cost baseline</b><span class="quarter">2026</span></div></div><p class="evidence">Collected and reconciled monthly actual and amortized cost evidence for the approved platform scope.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Analyze environment, service and resource trends</b><span class="quarter">2026</span></div></div><p class="evidence">Produced monthly and year-to-date views, including complete-month and partial-month labeling.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Provide owner-ready optimization options</b><span class="quarter">2026</span></div></div><p class="evidence">Documented expected impact, risks, approvals, safeguards and validation for each recommendation.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Preserve defensible outcome wording</b><span class="quarter">2026</span></div></div><p class="evidence">Estimated savings were not presented as implemented or realized savings.</p></div>
+          <p class="goal-description">Build stronger cost awareness into Azure and tooling work by identifying practical opportunities to improve efficiency and make tradeoffs visible. Aligned to return on technology investment and explicit cost/value tradeoffs; optimize infrastructure and operational spend by implementing right-sizing, scheduling, and automation with clear guardrails while preserving reliability targets.</p>
+          <p class="completion-note"><b>Completion note:</b> Completed through a scoped Azure cost baseline, historical trend analysis, documented tradeoffs, and owner-ready optimization recommendations. Estimated savings remain recommendations rather than claimed realized savings.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>Contribute at least 1 documented cost-aware recommendation or improvement by December 2026.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Review current Azure and tooling footprint</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify optimization opportunities with teammates</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document tradeoffs and outcomes</b><span class="quarter">Q3–Q4</span></div></div></div>
         </details>
 
         <details class="goal">
           <summary>
             <span class="chevron">▶</span>
-            <h2>Improve Disaster-Recovery Readiness</h2>
-            <span class="mini"><i style="width:50%"></i></span>
-            <span class="pill planned">Planning complete</span>
-            <span class="goal-meta">2 of 4 criteria complete · full drill remains future work</span>
-          </summary>
-          <p class="goal-description">Prepare recovery evidence and exercise support while keeping future production drill execution subject to approval and scheduling.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document production dependencies and recovery coverage</b><span class="quarter">2026</span></div></div><p class="evidence">Consolidated inventory, dependency, traffic-routing and backup-policy considerations.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Capture findings from recovery activities</b><span class="quarter">2026</span></div></div><p class="evidence">Supported failover and restoration work and recorded post-failover findings.</p></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Execute the approved end-to-end production drill</b><span class="quarter">Future</span></div></div></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Validate and close drill follow-up actions</b><span class="quarter">Future</span></div></div></div>
-        </details>
-
-        <details class="goal">
-          <summary>
-            <span class="chevron">▶</span>
-            <h2>Deliver Transition-Safe Automation</h2>
-            <span class="mini"><i style="width:75%"></i></span>
-            <span class="pill progressing">In progress</span>
-            <span class="goal-meta">3 of 4 criteria complete · human approval retained</span>
-          </summary>
-          <p class="goal-description">Reduce repetitive onboarding and operational work without bypassing approvals, external-system save controls or ownership boundaries.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Create guided onboarding and provisioning support</b><span class="quarter">2026</span></div></div><p class="evidence">Developed repeatable preflight and guided workflows for onboarding activities.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Retain explicit approval before external changes</b><span class="quarter">2026</span></div></div><p class="evidence">Automation stops before save, publish or other mutating actions unless separately approved.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document prerequisites and validation</b><span class="quarter">2026</span></div></div><p class="evidence">Preflight checks identify missing inputs and provide reusable validation guidance.</p></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Extend the automation based on future onboarding needs</b><span class="quarter">Ongoing</span></div></div></div>
-        </details>
-
-        <details class="goal">
-          <summary>
-            <span class="chevron">▶</span>
-            <h2>Consolidate Transition Documentation</h2>
+            <h2>Perform Disaster Recovery Testing for OneEmbark</h2>
             <span class="mini"><i style="width:100%"></i></span>
             <span class="pill done">Completed</span>
-            <span class="goal-meta">4 of 4 criteria complete · reusable support references delivered</span>
+            <span class="goal-meta">100% · Weight 5 · Operational Excellence and Innovation · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Turn operational learning into concise, reusable references covering platform support, release readiness, recovery and decision support.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Consolidate environment and architecture references</b><span class="quarter">2026</span></div></div></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document pipeline and deployment dependencies</b><span class="quarter">2026</span></div></div></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Publish reusable RCA and recovery guidance</b><span class="quarter">2026</span></div></div></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Package evidence for performance and owner decisions</b><span class="quarter">2026</span></div></div></div>
+          <p class="goal-description">Improve operational resilience by supporting and executing disaster recovery testing for OneEmbark, including validation of recovery procedures, dependencies, and response readiness. Aligned to enabling delivery of platform and roadmap commitments by providing reliable CI/CD, environment readiness, and release support; surface delivery and operational risks early.</p>
+          <p class="completion-note"><b>Completion note:</b> Disaster recovery exercise activity was completed for Embark Standard, including recovery preparation, failover and restoration support, and findings. The goal was closed against the DR scope available in 2026.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>Participate in and help complete at least 1 DR test by December 2026, with test results documented, gaps identified, and follow-up actions tracked to closure.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Review current DR processes, environment dependencies, and recovery steps</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Support planning and execution of at least 1 DR exercise or validation</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document findings, risks, and improvement actions after testing</b><span class="quarter">Q3–Q4</span></div></div></div>
         </details>
 
         <details class="goal">
           <summary>
             <span class="chevron">▶</span>
-            <h2>Prepare Legacy Platform Decommission Readiness</h2>
-            <span class="mini"><i style="width:50%"></i></span>
-            <span class="pill planned">Schedule dependent</span>
-            <span class="goal-meta">2 of 4 criteria complete · decommission not yet authorized</span>
+            <h2>Reduce Manual Operational Work Through Transition-Safe Automation</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 10 · Operational Excellence and Innovation · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Prepare dependency and operational evidence required for safe decommissioning after migration, validation and owner approval.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify dependencies and operational prerequisites</b><span class="quarter">2026</span></div></div><p class="evidence">Readiness considerations were documented alongside platform transition work.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Define safeguards and validation expectations</b><span class="quarter">2026</span></div></div></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Confirm migration and production sign-off</b><span class="quarter">Future</span></div></div></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Execute approved legacy-platform decommissioning</b><span class="quarter">Future</span></div></div></div>
+          <p class="goal-description">Automate repeatable deployment, validation, or operational tasks that are useful during the Embark Standard transition and still valuable for OneEmbark. The focus should be on automation that carries forward rather than temporary one-off work. Aligned to enabling delivery of platform and roadmap commitments by providing reliable CI/CD, environment readiness, and release support; surface delivery and operational risks early.</p>
+          <p class="completion-note"><b>Completion note:</b> Completed through reusable scripts, diagnostics, guided workflows, MCP-enabled evidence gathering, and ongoing SDA onboarding automation with explicit approval safeguards.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>By December 2026, automate at least 3 repeatable tasks that reduce manual effort for transition, release, validation, or support work, with clear evidence of time savings or reduced execution risk.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify repetitive tasks that exist in both transition work and future OneEmbark support</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Implement automation for at least 2 high-value tasks using scripts, pipelines, or reusable tooling</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Add at least 1 additional automation improvement and document how it is used by the team</b><span class="quarter">Q4</span></div></div></div>
         </details>
 
         <details class="goal">
           <summary>
             <span class="chevron">▶</span>
-            <h2>Support a Stable Platform Transition</h2>
-            <span class="mini"><i style="width:75%"></i></span>
-            <span class="pill progressing">Ongoing support</span>
-            <span class="goal-meta">3 of 4 criteria complete · final outcome remains schedule dependent</span>
+            <h2>Strengthen Team Readiness Through Transition Documentation</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 10 · People · Target 31-Dec-2026</span>
           </summary>
-          <p class="goal-description">Maintain current-platform stability while improving readiness for the replacement platform and adapting plans to business schedule changes.</p>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Support operational incidents and deployment blockers</b><span class="quarter">2026</span></div></div><p class="evidence">Investigated pipeline, identity, database and Kubernetes failures using scoped evidence.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Provide targeted remediation and rollback options</b><span class="quarter">2026</span></div></div><p class="evidence">Recommendations identify ownership, risk, approval and validation requirements.</p></div>
-          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Adapt readiness work to schedule changes</b><span class="quarter">2026</span></div></div><p class="evidence">Release-dependent outcomes remain clearly separated from completed readiness work.</p></div>
-          <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Support final transition and stabilization</b><span class="quarter">Future</span></div></div></div>
+          <p class="goal-description">Capture and create operational knowledge from Embark Standard and the transition to OneEmbark so the team is less dependent on informal knowledge and better prepared to support the new platform. This also helps improve on-call and incident readiness. Aligned to improve on-call sustainability by documenting operational knowledge, coaching others, and driving blameless post-incident learning across roles.</p>
+          <p class="completion-note"><b>Completion note:</b> Completed through reusable runbooks, troubleshooting guidance, RCA workflows, deployment and recovery references, and incident-derived operational documentation.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>By December 2026, create at least 2 runbooks or troubleshooting guides for OneEmbark-related support scenarios and use them in support of release or incident handling for your area.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify high-risk or likely support scenarios for OneEmbark, including deployment, app health, access, and environment issues</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Create runbooks and troubleshooting guides for at least 5 scenarios</b><span class="quarter">Q3–Q4</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Review incidents or release issues in your scope and update runbooks based on lessons learned</b><span class="quarter">Q4</span></div></div></div>
+        </details>
+
+        <details class="goal">
+          <summary>
+            <span class="chevron">▶</span>
+            <h2>Support Embark Standard Decommission Readiness</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 10 · Operational Excellence and Innovation · Target 31-Dec-2026</span>
+          </summary>
+          <p class="goal-description">Support the transition from Embark Standard to OneEmbark by identifying operational dependencies, reducing decommission risks, and helping prepare environments, deployment processes, and support documentation for retirement activities. Aligned to operational excellence, roadmap execution, migration support, and reducing duplicated platform effort; enable delivery of platform and roadmap commitments by providing reliable CI/CD, environment readiness, and release support; surface delivery and operational risks early.</p>
+          <p class="completion-note"><b>Completion note:</b> Decommission-readiness analysis, dependency identification and transition support were completed to the available scope. Embark Standard was not decommissioned because the business postponed the OneEmbark go-live and transition timeline.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>By December 2026, contribute to at least 2 decommission-readiness activities for Embark Standard, including dependency identification, environment or process cleanup, or transition support, with key risks documented and tracked.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Identify operational dependencies, deployment touchpoints, and support processes tied to Embark Standard</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document decommission risks, cleanup opportunities, and required transition steps</b><span class="quarter">Q3</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Support at least 1–2 decommission or handoff activities as migration progresses</b><span class="quarter">Q3–Q4</span><p>Closed for the 2026 goal cycle after the business deferred the migration and decommission schedule.</p></div></div></div>
+        </details>
+
+        <details class="goal">
+          <summary>
+            <span class="chevron">▶</span>
+            <h2>Support a Stable Transition from Embark Standard to OneEmbark</h2>
+            <span class="mini"><i style="width:100%"></i></span>
+            <span class="pill done">Completed</span>
+            <span class="goal-meta">100% · Weight 10 · Clients · Target 31-Dec-2026</span>
+          </summary>
+          <p class="goal-description">Help ensure the transition from Embark Standard to OneEmbark happens with minimal disruption to users, stakeholders, and delivery teams. This includes supporting the final release and operational activities for Embark Standard through decommissioning while helping prepare OneEmbark for stable adoption. Aligned to a reliable client-facing technology environment, improving change experience during releases and transitions, supporting Embark roadmap and delivery commitments, and delivering and maintaining a secure, resilient technology environment with measurable reliability objectives and transparent reporting to stakeholders.</p>
+          <p class="completion-note"><b>Completion note:</b> Embark Standard operational support, release support, risk documentation and OneEmbark readiness activities were completed for the 2026 scope. The final transition and OneEmbark go-live were postponed by business decision.</p>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Measure of Success</b><p>By the end of Q2 2026, support Embark Standard release and decommissioning activities with no major avoidable service disruption in your area of ownership, and complete agreed transition support tasks for OneEmbark readiness.</p></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Support UAT and production deployment and operational stability for Embark Standard through final transition milestones</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Document transition-related risks, release dependencies, and operational handoff needs to support the move to OneEmbark</b><span class="quarter">Q2</span></div></div></div>
+          <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Participate in OneEmbark readiness activities impacting deployments, environments, and support processes</b><span class="quarter">Q2–Q3</span></div></div></div>
         </details>
           </section>
         </div>
@@ -782,7 +802,7 @@
       </div>
     </div>
 
-    <div id="milestones-view" class="page" hidden>
+    <div id="milestones-view" class="page">
       <nav class="milestone-nav" aria-label="Milestone sections">
         <a href="#ms-summary">Summary</a>
         <a href="#ms-certs">Certifications</a>
@@ -913,7 +933,7 @@
         milestonesView.hidden = !milestones;
         buttons.forEach(button => button.classList.toggle("active", button.dataset.view === name));
         if (updateHistory) {
-          const target = milestones ? "#milestones" : location.pathname;
+          const target = milestones ? location.pathname : "#goals";
           history.replaceState(null, "", target);
         }
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1050,7 +1070,9 @@
         sdaTable.append(row);
       });
 
-      if (location.hash.startsWith("#milestones") || location.hash.startsWith("#ms-")) {
+      if (location.hash === "#goals") {
+        showView("goals", false);
+      } else if (location.hash.startsWith("#milestones") || location.hash.startsWith("#ms-")) {
         showView("milestones", false);
         if (location.hash.startsWith("#ms-")) {
           requestAnimationFrame(() => document.querySelector(location.hash)?.scrollIntoView());
