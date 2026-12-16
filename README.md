@@ -2,7 +2,7 @@
 
 A public-safe, static portfolio of Angelo Dungo's 2026 performance goals, success criteria, milestones, delivery summary and professional development.
 
-The site intentionally excludes internal work-item identifiers, ticket titles, company resource names, private documentation links and local file paths.
+The site publishes linked Azure DevOps work-item IDs with type, project and closed date. Internal ticket titles, confidential content, private documentation and local file paths remain excluded.
 
 ## Local preview
 
@@ -11,7 +11,7 @@ Open `index.html` in a browser.
 The site provides two views:
 
 - **Goals** - expandable annual goals with progress and evidence-backed success criteria.
-- **Milestones** - a section-for-section dashboard covering summary, certifications, trainings, ADO tickets, SDA provisioning and AI-assisted work.
+- **Milestones** - a dashboard covering summary, certifications, linked ADO tickets, SDA provisioning and AI-assisted work.
 
 Use `index.html#milestones` to open the milestone view directly.
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Angelo Dungo's 2026 performance goals, milestones and professional development highlights.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src https://learn.microsoft.com data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src https://learn.microsoft.com data:; base-uri 'none'; form-action 'none'">
   <title>Angelo Dungo | 2026 Performance Goals</title>
   <style>
     :root {
@@ -506,6 +506,45 @@
     tbody tr:hover { background: #1c2430; }
     td:first-child { color: #d2a8ff; font-weight: 600; }
     .note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+    .ticket-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .ticket-controls select,
+    .ticket-controls input {
+      min-height: 40px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #0d1117;
+      color: var(--ink);
+      font: inherit;
+    }
+    .ticket-controls select { min-width: 150px; }
+    .ticket-controls input { min-width: 240px; flex: 1; }
+    .ticket-count {
+      margin-bottom: 12px;
+      padding: 12px;
+      border-radius: 7px;
+      background: #0d1117;
+      color: var(--muted);
+      font: 12px/1.5 Consolas, monospace;
+    }
+    .ticket-link { color: var(--blue); font-family: Consolas, monospace; }
+    .ticket-private { color: var(--muted); }
+    .more-button {
+      display: block;
+      margin: 12px auto 0;
+      padding: 7px 18px;
+      cursor: pointer;
+      border: 1px solid #334155;
+      border-radius: 7px;
+      background: #1e293b;
+      color: var(--blue);
+      font: inherit;
+    }
     .empty-state {
       padding: 18px;
       border: 1px dashed #465466;
@@ -740,22 +779,9 @@
           </section>
         </div>
         <aside class="ticket-aside" aria-label="ADO ticket summary">
-          <h2>ADO Tickets <span class="pill done">211</span></h2>
-          <p>Public-safe monthly totals. Ticket IDs, titles, projects and internal links are intentionally excluded.</p>
-          <div class="ticket-months">
-            <div class="ticket-month"><span>January</span><b>6</b></div>
-            <div class="ticket-month"><span>February</span><b>4</b></div>
-            <div class="ticket-month"><span>March</span><b>5</b></div>
-            <div class="ticket-month"><span>April</span><b>9</b></div>
-            <div class="ticket-month"><span>May</span><b>10</b></div>
-            <div class="ticket-month"><span>June</span><b>13</b></div>
-            <div class="ticket-month"><span>July</span><b>34</b></div>
-            <div class="ticket-month"><span>August</span><b>30</b></div>
-            <div class="ticket-month"><span>September</span><b>22</b></div>
-            <div class="ticket-month"><span>October</span><b>39</b></div>
-            <div class="ticket-month"><span>November</span><b>22</b></div>
-            <div class="ticket-month"><span>December</span><b>17</b></div>
-          </div>
+          <h2>ADO Tickets <span class="pill done" id="ticket-side-count">212</span></h2>
+          <p>Closed work items assigned to me in 2026. Open linked IDs in Azure DevOps.</p>
+          <div class="ticket-months" id="ticket-months-side"></div>
         </aside>
       </div>
     </div>
@@ -764,7 +790,6 @@
       <nav class="milestone-nav" aria-label="Milestone sections">
         <a href="#ms-summary">Summary</a>
         <a href="#ms-certs">Certifications</a>
-        <a href="#ms-training">Trainings</a>
         <a href="#ms-tickets">ADO Tickets</a>
         <a href="#ms-sda">SDA Provisioning</a>
         <a href="#ms-ai">AI Usage</a>
@@ -772,8 +797,7 @@
 
       <section class="milestone-kpis" aria-label="Milestone summary">
         <article class="kpi blue"><h2>Active certifications</h2><strong>1</strong><span>Microsoft credential verified</span></article>
-        <article class="kpi violet"><h2>Learning areas</h2><strong>3</strong><span>Applied directly to delivery work</span></article>
-        <article class="kpi green"><h2>Completed work items</h2><strong>211</strong><span>Monthly aggregate; details excluded</span></article>
+        <article class="kpi green"><h2>Completed work items</h2><strong>212</strong><span>Each ID links to Azure DevOps</span></article>
         <article class="kpi amber"><h2>SDA / automation items</h2><strong>21</strong><span>Provisioning and operational support</span></article>
         <article class="kpi blue"><h2>Reusable outputs</h2><strong>6+</strong><span>Tools, runbooks and decision packages</span></article>
       </section>
@@ -816,51 +840,24 @@
         <p class="note">Credential status and expiration were verified through Microsoft Learn. The CKAD certification goal remains separate and was not completed in 2026.</p>
       </section>
 
-      <section id="ms-training" class="panel">
-        <h2>Trainings completed</h2>
-        <p class="sub">Learning areas completed or applied during 2026. Public achievement links can be added when verified.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>#</th><th>Training / learning area</th><th>Type</th><th>Date</th><th>Evidence</th></tr></thead>
-            <tbody>
-              <tr><td>1</td><td>Kubernetes diagnostics and operational support</td><td>Applied learning</td><td>2026</td><td>Diagnostic dashboard, RCA workflow and live investigations</td></tr>
-              <tr><td>2</td><td>Azure Cost Management and cost-aware decision support</td><td>Applied learning</td><td>2026</td><td>Historical cost baseline, utilization analysis and optimization package</td></tr>
-              <tr><td>3</td><td>Observability-supported root-cause analysis</td><td>Applied learning</td><td>2026</td><td>Scoped Kubernetes, log and APM investigation workflow</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">These entries describe evidenced practical learning. They are not represented as Microsoft Learn completions or formal certifications without a verified achievement record.</p>
-      </section>
-
       <section id="ms-tickets" class="panel">
         <h2>ADO tickets completed</h2>
-        <p class="sub">Closed delivery and operational work recorded during 2026, shown as a public-safe monthly aggregate.</p>
-        <div class="bars" role="img" aria-label="Monthly completed work items: January 6, February 4, March 5, April 9, May 10, June 13, July 34, August 30, September 22, October 39, November 22, December 17.">
-          <div><b>6</b><i style="height:15px"></i>Jan</div>
-          <div><b>4</b><i style="height:10px"></i>Feb</div>
-          <div><b>5</b><i style="height:13px"></i>Mar</div>
-          <div><b>9</b><i style="height:23px"></i>Apr</div>
-          <div><b>10</b><i style="height:26px"></i>May</div>
-          <div><b>13</b><i style="height:33px"></i>Jun</div>
-          <div><b>34</b><i style="height:87px"></i>Jul</div>
-          <div><b>30</b><i style="height:77px"></i>Aug</div>
-          <div><b>22</b><i style="height:56px"></i>Sep</div>
-          <div><b>39</b><i style="height:100px"></i>Oct</div>
-          <div><b>22</b><i style="height:56px"></i>Nov</div>
-          <div><b>17</b><i style="height:44px"></i>Dec</div>
+        <p class="sub">Work items assigned to me in Azure DevOps with state Closed, by month of last change.</p>
+        <div class="bars" id="ticket-bars" role="img" aria-label="Monthly completed Azure DevOps work items"></div>
+        <div class="ticket-controls">
+          <select id="ticket-type" aria-label="Filter by work item type"><option value="">All types</option></select>
+          <select id="ticket-project" aria-label="Filter by project"><option value="">All projects</option></select>
+          <input id="ticket-search" type="search" placeholder="Search ticket ID">
         </div>
+        <div class="ticket-count" id="ticket-count"></div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Period</th><th>Completed items</th><th>Public evidence treatment</th></tr></thead>
-            <tbody>
-              <tr><td>Q1</td><td>15</td><td>Aggregate only</td></tr>
-              <tr><td>Q2</td><td>32</td><td>Aggregate only</td></tr>
-              <tr><td>Q3</td><td>86</td><td>Aggregate only</td></tr>
-              <tr><td>Q4</td><td>78</td><td>Aggregate only</td></tr>
-            </tbody>
+            <thead><tr><th>ID</th><th>Title</th><th>Type</th><th>Project</th><th>Closed</th></tr></thead>
+            <tbody id="ticket-table"></tbody>
           </table>
         </div>
-        <p class="note">Individual work-item IDs, titles, projects and internal links are intentionally omitted from the public site.</p>
+        <button type="button" class="more-button" id="ticket-more" hidden>Show more</button>
+        <p class="note">Ticket IDs link to access-controlled Azure DevOps work items. Internal titles are deliberately withheld from this public GitHub Pages site.</p>
       </section>
 
       <section id="ms-sda" class="panel">
@@ -901,8 +898,9 @@
     </div>
   </main>
 
-  <footer>Angelo Dungo · 2026 performance portfolio · Internal identifiers and confidential links intentionally excluded</footer>
+  <footer>Angelo Dungo · 2026 performance portfolio · Ticket titles and confidential content intentionally excluded</footer>
 
+  <script src="tickets.js"></script>
   <script>
     (() => {
       const buttons = document.querySelectorAll(".view-tabs button");
@@ -928,6 +926,102 @@
       document.getElementById("collapse-all").addEventListener("click", () => {
         document.querySelectorAll(".goal").forEach(goal => { goal.open = false; });
       });
+
+      const tickets = Array.isArray(window.GELO_TICKETS) ? window.GELO_TICKETS : [];
+      const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      const monthShort = ["26-01", "26-02", "26-03", "26-04", "26-05", "26-06", "26-07", "26-08", "26-09", "26-10", "26-11", "26-12"];
+      const monthly = Array.from({ length: 12 }, (_, month) => tickets.filter(ticket => Number(ticket.closed.slice(5, 7)) === month + 1).length);
+      const maxMonthly = Math.max(...monthly, 1);
+      const sideMonths = document.getElementById("ticket-months-side");
+      const bars = document.getElementById("ticket-bars");
+
+      monthly.forEach((count, month) => {
+        const side = document.createElement("div");
+        side.className = "ticket-month";
+        const label = document.createElement("span");
+        label.textContent = monthNames[month];
+        const value = document.createElement("b");
+        value.textContent = count;
+        side.append(label, value);
+        sideMonths.append(side);
+
+        const barItem = document.createElement("div");
+        const barValue = document.createElement("b");
+        barValue.textContent = count;
+        const bar = document.createElement("i");
+        bar.style.height = `${Math.max(4, Math.round((count / maxMonthly) * 100))}px`;
+        const barLabel = document.createTextNode(monthShort[month]);
+        barItem.append(barValue, bar, barLabel);
+        bars.append(barItem);
+      });
+
+      document.getElementById("ticket-side-count").textContent = tickets.length;
+      const typeFilter = document.getElementById("ticket-type");
+      const projectFilter = document.getElementById("ticket-project");
+      const search = document.getElementById("ticket-search");
+      const table = document.getElementById("ticket-table");
+      const count = document.getElementById("ticket-count");
+      const more = document.getElementById("ticket-more");
+      let visible = 25;
+
+      function populateFilter(select, values) {
+        [...new Set(values)].sort().forEach(value => {
+          const option = document.createElement("option");
+          option.value = value;
+          option.textContent = value;
+          select.append(option);
+        });
+      }
+
+      populateFilter(typeFilter, tickets.map(ticket => ticket.type));
+      populateFilter(projectFilter, tickets.map(ticket => ticket.project));
+
+      function renderTickets() {
+        const query = search.value.trim();
+        const filtered = tickets.filter(ticket =>
+          (!typeFilter.value || ticket.type === typeFilter.value) &&
+          (!projectFilter.value || ticket.project === projectFilter.value) &&
+          (!query || String(ticket.id).includes(query))
+        );
+        table.replaceChildren();
+        filtered.slice(0, visible).forEach(ticket => {
+          const row = document.createElement("tr");
+          const idCell = document.createElement("td");
+          const link = document.createElement("a");
+          link.className = "ticket-link";
+          link.href = `https://dev.azure.com/wtwdst/_workitems/edit/${ticket.id}`;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = ticket.id;
+          idCell.append(link);
+
+          const titleCell = document.createElement("td");
+          titleCell.className = "ticket-private";
+          titleCell.textContent = "Private Azure DevOps work item";
+
+          const typeCell = document.createElement("td");
+          typeCell.textContent = ticket.type;
+          const projectCell = document.createElement("td");
+          projectCell.textContent = ticket.project;
+          const dateCell = document.createElement("td");
+          dateCell.textContent = ticket.closed;
+          row.append(idCell, titleCell, typeCell, projectCell, dateCell);
+          table.append(row);
+        });
+        count.textContent = `${Math.min(visible, filtered.length)} shown of ${filtered.length} matching · ${tickets.length} total`;
+        more.hidden = visible >= filtered.length;
+        more.textContent = `Show ${Math.min(25, filtered.length - visible)} more`;
+      }
+
+      [typeFilter, projectFilter, search].forEach(control => control.addEventListener("input", () => {
+        visible = 25;
+        renderTickets();
+      }));
+      more.addEventListener("click", () => {
+        visible += 25;
+        renderTickets();
+      });
+      renderTickets();
 
       if (location.hash.startsWith("#milestones") || location.hash.startsWith("#ms-")) {
         showView("milestones", false);
