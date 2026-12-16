@@ -11,7 +11,7 @@ Open `index.html` in a browser.
 The site provides two views:
 
 - **Goals** - expandable annual goals with progress and evidence-backed success criteria.
-- **Milestones** - a dashboard of delivery highlights, development, automation and AI-assisted work.
+- **Milestones** - a section-for-section dashboard covering summary, certifications, trainings, ADO tickets, SDA provisioning and AI-assisted work.
 
 Use `index.html#milestones` to open the milestone view directly.
 

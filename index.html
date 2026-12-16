@@ -141,6 +141,46 @@
       width: min(1120px, calc(100% - 32px));
       margin: 20px auto 60px;
     }
+    .goals-page { width: min(1440px, calc(100% - 32px)); }
+    .goals-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 20px;
+      align-items: start;
+    }
+    .ticket-aside {
+      position: sticky;
+      top: 12px;
+      overflow: hidden;
+      max-height: calc(100vh - 24px);
+      border: 1px solid var(--line);
+      border-top: 4px solid #0078d4;
+      border-radius: 10px;
+      background: var(--card);
+      box-shadow: 0 10px 30px #0006;
+    }
+    .ticket-aside h2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0;
+      padding: 12px 14px;
+      background: linear-gradient(90deg, #0078d422, transparent);
+      font-size: 15px;
+    }
+    .ticket-aside p { margin: 0; padding: 0 14px 12px; color: var(--muted); font-size: 12px; }
+    .ticket-months { overflow: auto; border-top: 1px solid var(--line); }
+    .ticket-month {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 14px;
+      border-bottom: 1px solid #21262d;
+      font-size: 13px;
+      transition: background .15s, padding-left .15s;
+    }
+    .ticket-month:hover { padding-left: 18px; background: #1a2029; }
+    .ticket-month b { color: var(--green); font-family: Consolas, monospace; }
     .dashboard,
     .milestone-kpis {
       display: grid;
@@ -415,6 +455,15 @@
     tbody tr:hover { background: #1c2430; }
     td:first-child { color: #d2a8ff; font-weight: 600; }
     .note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+    .empty-state {
+      padding: 18px;
+      border: 1px dashed #465466;
+      border-radius: 8px;
+      background: #0d111780;
+      color: var(--muted);
+      text-align: center;
+    }
+    .empty-state b { display: block; margin-bottom: 4px; color: var(--ink); }
 
     footer {
       padding: 20px 16px 34px;
@@ -436,6 +485,8 @@
       header { padding: 18px 16px; }
       header h1 { font-size: 18px; }
       .page { width: min(100% - 20px, 1120px); margin-top: 12px; }
+      .goals-layout { grid-template-columns: 1fr; }
+      .ticket-aside { position: static; max-height: none; }
       .dashboard, .milestone-kpis { grid-template-columns: 1fr 1fr; }
       .goal > summary { padding: 12px; }
       .goal h2 { order: 3; flex-basis: 100%; }
@@ -483,21 +534,23 @@
   </header>
 
   <main>
-    <div id="goals-view" class="page">
-      <section class="dashboard" aria-label="Goal summary">
+    <div id="goals-view" class="page goals-page">
+      <div class="goals-layout">
+        <div>
+          <section class="dashboard" aria-label="Goal summary">
         <article class="kpi green"><h2>Overall progress</h2><strong>74%</strong><span>26 of 35 criteria evidenced</span></article>
         <article class="kpi blue"><h2>Annual goals</h2><strong>9</strong><span>Retained and evidence-backed</span></article>
         <article class="kpi violet"><h2>Completed goals</h2><strong>3</strong><span>All listed criteria complete</span></article>
         <article class="kpi amber"><h2>Readiness goals</h2><strong>4</strong><span>Dependent on schedule or owner approval</span></article>
-      </section>
+          </section>
 
-      <div class="toolbar">
-        <button type="button" id="expand-all">Expand all</button>
-        <button type="button" id="collapse-all">Collapse all</button>
-        <button type="button" onclick="window.print()">Print / save PDF</button>
-      </div>
+          <div class="toolbar">
+            <button type="button" id="expand-all">Expand all</button>
+            <button type="button" id="collapse-all">Collapse all</button>
+            <button type="button" onclick="window.print()">Print / save PDF</button>
+          </div>
 
-      <section id="goals" aria-label="Annual performance goals">
+          <section id="goals" aria-label="Annual performance goals">
         <details class="goal" open>
           <summary>
             <span class="chevron">▶</span>
@@ -631,29 +684,50 @@
           <div class="criterion complete"><div class="criterion-row"><span class="check">✓</span><div class="criterion-text"><b>Adapt readiness work to schedule changes</b><span class="quarter">2026</span></div></div><p class="evidence">Release-dependent outcomes remain clearly separated from completed readiness work.</p></div>
           <div class="criterion"><div class="criterion-row"><span class="check">○</span><div class="criterion-text"><b>Support final transition and stabilization</b><span class="quarter">Future</span></div></div></div>
         </details>
-      </section>
+          </section>
+        </div>
+        <aside class="ticket-aside" aria-label="ADO ticket summary">
+          <h2>ADO Tickets <span class="pill done">211</span></h2>
+          <p>Public-safe monthly totals. Ticket IDs, titles, projects and internal links are intentionally excluded.</p>
+          <div class="ticket-months">
+            <div class="ticket-month"><span>January</span><b>6</b></div>
+            <div class="ticket-month"><span>February</span><b>4</b></div>
+            <div class="ticket-month"><span>March</span><b>5</b></div>
+            <div class="ticket-month"><span>April</span><b>9</b></div>
+            <div class="ticket-month"><span>May</span><b>10</b></div>
+            <div class="ticket-month"><span>June</span><b>13</b></div>
+            <div class="ticket-month"><span>July</span><b>34</b></div>
+            <div class="ticket-month"><span>August</span><b>30</b></div>
+            <div class="ticket-month"><span>September</span><b>22</b></div>
+            <div class="ticket-month"><span>October</span><b>39</b></div>
+            <div class="ticket-month"><span>November</span><b>22</b></div>
+            <div class="ticket-month"><span>December</span><b>17</b></div>
+          </div>
+        </aside>
+      </div>
     </div>
 
     <div id="milestones-view" class="page" hidden>
       <nav class="milestone-nav" aria-label="Milestone sections">
         <a href="#ms-summary">Summary</a>
-        <a href="#ms-highlights">Highlights</a>
-        <a href="#ms-development">Development</a>
-        <a href="#ms-delivery">Delivery</a>
-        <a href="#ms-automation">Automation</a>
+        <a href="#ms-certs">Certifications</a>
+        <a href="#ms-training">Trainings</a>
+        <a href="#ms-tickets">ADO Tickets</a>
+        <a href="#ms-sda">SDA Provisioning</a>
         <a href="#ms-ai">AI Usage</a>
       </nav>
 
       <section class="milestone-kpis" aria-label="Milestone summary">
-        <article class="kpi blue"><h2>Goals tracked</h2><strong>9</strong><span>Evidence-backed annual objectives</span></article>
-        <article class="kpi violet"><h2>Work items</h2><strong>211</strong><span>Monthly aggregate; details excluded</span></article>
-        <article class="kpi green"><h2>Automation items</h2><strong>21</strong><span>Provisioning and operational support</span></article>
-        <article class="kpi amber"><h2>Reusable outputs</h2><strong>6+</strong><span>Tools, runbooks and decision packages</span></article>
+        <article class="kpi blue"><h2>Certifications renewed</h2><strong>0</strong><span>No verified 2026 renewal supplied</span></article>
+        <article class="kpi violet"><h2>Learning areas</h2><strong>3</strong><span>Applied directly to delivery work</span></article>
+        <article class="kpi green"><h2>Completed work items</h2><strong>211</strong><span>Monthly aggregate; details excluded</span></article>
+        <article class="kpi amber"><h2>SDA / automation items</h2><strong>21</strong><span>Provisioning and operational support</span></article>
+        <article class="kpi blue"><h2>Reusable outputs</h2><strong>6+</strong><span>Tools, runbooks and decision packages</span></article>
       </section>
 
       <section id="ms-summary" class="panel">
         <h2>2026 summary</h2>
-        <p class="sub">Highlights across platform support, readiness, automation, learning and AI-assisted delivery.</p>
+        <p class="sub">Highlights across certifications, learning, delivery, SDA provisioning and AI-assisted work.</p>
         <ul class="summary-list">
           <li>Applied Kubernetes skills to live operational support and reusable diagnostic tooling.</li>
           <li>Produced scoped Azure cost history, inventory, utilization analysis and owner-ready optimization options.</li>
@@ -661,11 +735,7 @@
           <li>Developed onboarding and provisioning support that retains human approval for external changes.</li>
           <li>Consolidated technical evidence into reusable support references and performance documentation.</li>
         </ul>
-      </section>
-
-      <section id="ms-highlights" class="panel">
-        <h2>Key milestones</h2>
-        <p class="sub">Completed delivery and readiness outcomes supported by retained evidence.</p>
+        <h3 style="margin:18px 0 10px;font-size:15px">Key milestones</h3>
         <div class="milestone-grid">
           <article class="milestone-card"><time>2026 · Delivered</time><h3>Kubernetes diagnostic dashboard and RCA workflow</h3><p>Delivered a read-only diagnostic application for scoped cluster, environment and namespace investigation with exportable findings and approval-aware recommendations.</p><div class="chips"><span class="chip">Kubernetes</span><span class="chip">Observability</span><span class="chip">RCA</span></div></article>
           <article class="milestone-card"><time>2026 · Delivered</time><h3>Cloud cost baseline and optimization assessment</h3><p>Built historical cost, resource inventory and utilization evidence, then documented decision options without presenting recommendations as implemented savings.</p><div class="chips"><span class="chip">Azure</span><span class="chip">Cost Management</span><span class="chip">FinOps</span></div></article>
@@ -676,20 +746,34 @@
         </div>
       </section>
 
-      <section id="ms-development" class="panel">
-        <h2>Professional development</h2>
-        <p class="sub">Evidence-backed learning and practical application during 2026.</p>
-        <div class="milestone-grid">
-          <article class="milestone-card"><time>Practical application</time><h3>Kubernetes diagnostics</h3><p>Applied learning across pods, deployments, rollouts, events, probes, endpoints, resource usage and scoped logs.</p></article>
-          <article class="milestone-card"><time>Practical application</time><h3>Azure cost analysis</h3><p>Developed Cost Management, inventory and utilization-analysis capability through a scoped platform assessment.</p></article>
-          <article class="milestone-card"><time>Practical application</time><h3>Observability-supported RCA</h3><p>Developed a workflow combining Kubernetes evidence with logs, APM signals and explicit evidence-gap reporting.</p></article>
-          <article class="milestone-card"><time>Goal status</time><h3>CKAD certification</h3><p>The certification was not completed in 2026; the underlying Kubernetes skills were applied to live support and tooling.</p></article>
+      <section id="ms-certs" class="panel">
+        <h2>Certifications renewed in 2026</h2>
+        <p class="sub">Verified professional certifications renewed during the year, with public credential evidence where available.</p>
+        <div class="empty-state">
+          <b>No verified 2026 certification renewal has been added.</b>
+          The CKAD certification goal was not completed in 2026; the underlying Kubernetes skills were applied to operational support and tooling instead.
         </div>
       </section>
 
-      <section id="ms-delivery" class="panel">
-        <h2>Completed delivery work</h2>
-        <p class="sub">Monthly aggregate only; internal work-item identifiers, titles and confidential links are intentionally excluded.</p>
+      <section id="ms-training" class="panel">
+        <h2>Trainings completed</h2>
+        <p class="sub">Learning areas completed or applied during 2026. Public achievement links can be added when verified.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Training / learning area</th><th>Type</th><th>Date</th><th>Evidence</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Kubernetes diagnostics and operational support</td><td>Applied learning</td><td>2026</td><td>Diagnostic dashboard, RCA workflow and live investigations</td></tr>
+              <tr><td>2</td><td>Azure Cost Management and cost-aware decision support</td><td>Applied learning</td><td>2026</td><td>Historical cost baseline, utilization analysis and optimization package</td></tr>
+              <tr><td>3</td><td>Observability-supported root-cause analysis</td><td>Applied learning</td><td>2026</td><td>Scoped Kubernetes, log and APM investigation workflow</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">These entries describe evidenced practical learning. They are not represented as Microsoft Learn completions or formal certifications without a verified achievement record.</p>
+      </section>
+
+      <section id="ms-tickets" class="panel">
+        <h2>ADO tickets completed</h2>
+        <p class="sub">Closed delivery and operational work recorded during 2026, shown as a public-safe monthly aggregate.</p>
         <div class="bars" role="img" aria-label="Monthly completed work items: January 6, February 4, March 5, April 9, May 10, June 13, July 34, August 30, September 22, October 39, November 22, December 17.">
           <div><b>6</b><i style="height:15px"></i>Jan</div>
           <div><b>4</b><i style="height:10px"></i>Feb</div>
@@ -704,23 +788,35 @@
           <div><b>22</b><i style="height:56px"></i>Nov</div>
           <div><b>17</b><i style="height:44px"></i>Dec</div>
         </div>
-        <p class="note">The aggregate represents closed delivery and operational work recorded during 2026. It is included as supporting context rather than a public ticket register.</p>
-      </section>
-
-      <section id="ms-automation" class="panel">
-        <h2>Automation and operational work</h2>
-        <p class="sub">Public-safe summary of provisioning, onboarding and repeatable operational work.</p>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Area</th><th>Outcome</th><th>Safeguard</th></tr></thead>
+            <thead><tr><th>Period</th><th>Completed items</th><th>Public evidence treatment</th></tr></thead>
             <tbody>
-              <tr><td>Provisioning</td><td>Supported repeatable client and environment provisioning activities.</td><td>Owner approval remains required.</td></tr>
-              <tr><td>Configuration</td><td>Investigated application settings, access and deployment prerequisites.</td><td>No unapproved external changes.</td></tr>
-              <tr><td>Database operations</td><td>Supported controlled data and credential-maintenance activities.</td><td>Credential values are never retained in evidence.</td></tr>
-              <tr><td>Preflight automation</td><td>Developed guided checks that identify missing inputs before execution.</td><td>Manual save and publish steps are preserved.</td></tr>
+              <tr><td>Q1</td><td>15</td><td>Aggregate only</td></tr>
+              <tr><td>Q2</td><td>32</td><td>Aggregate only</td></tr>
+              <tr><td>Q3</td><td>86</td><td>Aggregate only</td></tr>
+              <tr><td>Q4</td><td>78</td><td>Aggregate only</td></tr>
             </tbody>
           </table>
         </div>
+        <p class="note">Individual work-item IDs, titles, projects and internal links are intentionally omitted from the public site.</p>
+      </section>
+
+      <section id="ms-sda" class="panel">
+        <h2>SDA provisioning tickets</h2>
+        <p class="sub">Public-safe summary of SDA provisioning, onboarding and related automation work.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Area</th><th>Work completed</th><th>Status / safeguard</th></tr></thead>
+            <tbody>
+              <tr><td>Provisioning</td><td>Supported repeatable client and environment provisioning activities.</td><td>Ongoing initiative; owner approval retained</td></tr>
+              <tr><td>Configuration</td><td>Investigated application settings, access and deployment prerequisites.</td><td>No unapproved external changes</td></tr>
+              <tr><td>Database operations</td><td>Supported controlled data and credential-maintenance activities.</td><td>Credential values excluded from evidence</td></tr>
+              <tr><td>Preflight automation</td><td>Developed guided checks that identify missing inputs before execution.</td><td>Manual save and publish steps preserved</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">The retained evidence contains 21 automation-related items. Individual internal ticket details are not published.</p>
       </section>
 
       <section id="ms-ai" class="panel">
