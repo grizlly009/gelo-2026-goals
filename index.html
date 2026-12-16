@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Angelo Dungo's 2026 performance goals, milestones and professional development highlights.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src https://learn.microsoft.com data:; base-uri 'none'; form-action 'none'">
   <title>Angelo Dungo | 2026 Performance Goals</title>
   <style>
     :root {
@@ -412,6 +412,57 @@
     }
     .milestone-card h3 { margin: 5px 0; font-size: 14px; }
     .milestone-card p { margin: 0; color: var(--muted); font-size: 12px; }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 12px;
+    }
+    .cert-card {
+      display: grid;
+      grid-template-columns: 90px minmax(0, 1fr);
+      align-items: center;
+      gap: 14px;
+      min-height: 172px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--green);
+      border-radius: 10px;
+      background: var(--card-2);
+      transition: transform .2s, border-color .2s, box-shadow .2s;
+    }
+    .cert-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--green);
+      box-shadow: 0 8px 24px #3fb95026;
+    }
+    .cert-badge {
+      width: 82px;
+      height: 82px;
+      object-fit: contain;
+      filter: drop-shadow(0 5px 8px #0008);
+    }
+    .cert-status {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 2px 11px;
+      border: 1px solid #86d9a2;
+      border-radius: 999px;
+      background: #e7fff0;
+      color: #176b36;
+      font: 12px/1.5 Consolas, monospace;
+      box-shadow: 0 0 10px #3fb95044;
+    }
+    .cert-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.25;
+    }
+    .cert-card a {
+      color: var(--blue);
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .cert-card a:hover { text-decoration: underline; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .chip {
       padding: 2px 8px;
@@ -497,6 +548,8 @@
       .bars { gap: 3px; }
       .panel { padding: 15px 12px; }
       .table-wrap { overflow-x: auto; }
+      .cert-card { grid-template-columns: 72px minmax(0, 1fr); padding: 14px; }
+      .cert-badge { width: 66px; height: 66px; }
     }
     @media (max-width: 390px) {
       .dashboard, .milestone-kpis { grid-template-columns: 1fr; }
@@ -750,16 +803,13 @@
       <section id="ms-certs" class="panel">
         <h2>Certifications renewed in 2026</h2>
         <p class="sub">Verified professional certifications renewed during the year, with public credential evidence where available.</p>
-        <div class="milestone-grid">
-          <article class="milestone-card">
-            <time>Active · Expires 29 December 2027</time>
-            <h3>Microsoft Certified: DevOps Engineer Expert</h3>
-            <p>Validates expertise in DevOps processes, source control, build and release pipelines, security, compliance and instrumentation across Azure DevOps and GitHub.</p>
-            <div class="chips">
-              <span class="chip">Microsoft</span>
-              <span class="chip">DevOps</span>
-              <span class="chip">Expert</span>
-              <a class="chip" href="https://learn.microsoft.com/en-us/users/gelod-7025/credentials/a53c46231486304f?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer">View credential ↗</a>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <img class="cert-badge" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified Expert badge">
+            <div>
+              <span class="cert-status">Renewed 2026</span>
+              <h3>Microsoft Certified:<br>DevOps Engineer Expert</h3>
+              <a href="https://learn.microsoft.com/en-us/users/gelod-7025/credentials/a53c46231486304f?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer">View credential</a>
             </div>
           </article>
         </div>
