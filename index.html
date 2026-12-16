@@ -387,31 +387,6 @@
     .summary-list { margin: 0; padding-left: 20px; }
     .summary-list li { margin-bottom: 6px; }
     .summary-list li::marker { color: var(--blue); }
-    .milestone-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .milestone-card {
-      padding: 13px 14px;
-      border: 1px solid var(--line);
-      border-left: 4px solid var(--green);
-      border-radius: 8px;
-      background: var(--card-2);
-      transition: transform .2s, border-color .2s, box-shadow .2s;
-    }
-    .milestone-card:hover {
-      transform: translateY(-4px);
-      border-color: #0078d4;
-      box-shadow: 0 8px 22px #0078d440;
-    }
-    .milestone-card time {
-      color: var(--green);
-      font: 11px/1.3 Consolas, monospace;
-      text-transform: uppercase;
-    }
-    .milestone-card h3 { margin: 5px 0; font-size: 14px; }
-    .milestone-card p { margin: 0; color: var(--muted); font-size: 12px; }
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -489,6 +464,15 @@
       background: linear-gradient(#58a6ff, #1f6feb);
       box-shadow: 0 0 12px #58a6ff33;
       transform-origin: bottom;
+    }
+    .ai-metrics .kpi { padding: 18px; }
+    .ai-metrics .kpi strong { font-size: 30px; }
+    .ai-metrics .kpi span { display: block; margin-top: 8px; }
+    .ai-work-table th:first-child,
+    .ai-work-table td:first-child {
+      width: 220px;
+      color: var(--ink);
+      font-weight: 600;
     }
     table {
       width: 100%;
@@ -603,7 +587,7 @@
       header h1, header p, .kpi strong, .panel, .goal, .criterion-text p, .goal-description, .note { color: #111; }
       header h1::before, header h1::after { content: none; }
       .page { width: 100%; margin: 10px 0; }
-      .kpi, .goal, .panel, .milestone-card { background: white; border-color: #888; box-shadow: none; }
+      .kpi, .goal, .panel { background: white; border-color: #888; box-shadow: none; }
       .goal { break-inside: avoid; }
       .criterion.complete { background: #eef9f0; }
       details > * { display: block; }
@@ -812,15 +796,6 @@
           <li>Delivered Embark SDA deployment and configuration work across approved environments, including application, database and supporting platform updates.</li>
           <li>Supported SDA client provisioning and onboarding across North America and EMEA, covering deployment-pipeline setup, configuration, access and operational follow-up.</li>
         </ul>
-        <h3 style="margin:18px 0 10px;font-size:15px">Key milestones</h3>
-        <div class="milestone-grid">
-          <article class="milestone-card"><time>2026 · Delivered</time><h3>Kubernetes diagnostic dashboard and RCA workflow</h3><p>Delivered a read-only diagnostic application for scoped cluster, environment and namespace investigation with exportable findings and approval-aware recommendations.</p><div class="chips"><span class="chip">Kubernetes</span><span class="chip">Observability</span><span class="chip">RCA</span></div></article>
-          <article class="milestone-card"><time>2026 · Delivered</time><h3>Cloud cost baseline and optimization assessment</h3><p>Built historical cost, resource inventory and utilization evidence, then documented decision options without presenting recommendations as implemented savings.</p><div class="chips"><span class="chip">Azure</span><span class="chip">Cost Management</span><span class="chip">FinOps</span></div></article>
-          <article class="milestone-card"><time>2026 · Supported</time><h3>Disaster-recovery exercise support</h3><p>Supported failover and restoration activities, documented results and captured post-failover findings for future exercises.</p><div class="chips"><span class="chip">DR</span><span class="chip">Traffic routing</span><span class="chip">Validation</span></div></article>
-          <article class="milestone-card"><time>2026 · Resolved</time><h3>Workload-identity database remediation</h3><p>Identified the workload identity and validated the database access required by an integration service, resolving a deployment blocker.</p><div class="chips"><span class="chip">Managed identity</span><span class="chip">Azure SQL</span><span class="chip">Kubernetes</span></div></article>
-          <article class="milestone-card"><time>2026 · Ongoing</time><h3>Onboarding and provisioning automation</h3><p>Developed preflight and guided onboarding support while preserving manual approval and save steps for external changes.</p><div class="chips"><span class="chip">Automation</span><span class="chip">Provisioning</span><span class="chip">Human approval</span></div></article>
-          <article class="milestone-card"><time>2026 · Delivered</time><h3>Transition and operational documentation</h3><p>Consolidated architecture, environment, pipeline, RCA, recovery and decision-support evidence into reusable references.</p><div class="chips"><span class="chip">Documentation</span><span class="chip">Readiness</span><span class="chip">Knowledge sharing</span></div></article>
-        </div>
       </section>
 
       <section id="ms-certs" class="panel">
@@ -873,21 +848,38 @@
 
       <section id="ms-ai" class="panel">
         <h2>AI usage and work completed</h2>
-        <p class="sub">AI-assisted evidence gathering, analysis, technical delivery and performance documentation.</p>
+        <p class="sub">GitHub Copilot CLI sessions from June 3 to December 1, 2026, grouped by the work they supported.</p>
+        <div class="milestone-kpis ai-metrics" aria-label="AI usage summary">
+          <article class="kpi blue"><strong>137</strong><span>Sessions</span></article>
+          <article class="kpi violet"><strong>3.4k + 1.8k + 0.6k</strong><span>API calls (~5.9k)</span></article>
+          <article class="kpi green"><strong>~502M</strong><span>Input tokens</span></article>
+          <article class="kpi violet"><strong>~3.3M</strong><span>Output tokens</span></article>
+        </div>
+        <div class="bars" aria-label="Copilot CLI sessions by month">
+          <div><b>19</b><i style="height:51%"></i><span>Jun</span></div>
+          <div><b>37</b><i style="height:100%"></i><span>Jul</span></div>
+          <div><b>27</b><i style="height:73%"></i><span>Aug</span></div>
+          <div><b>19</b><i style="height:51%"></i><span>Sep</span></div>
+          <div><b>13</b><i style="height:35%"></i><span>Oct</span></div>
+          <div><b>20</b><i style="height:54%"></i><span>Nov</span></div>
+          <div><b>2</b><i style="height:5%"></i><span>Dec</span></div>
+        </div>
         <div class="table-wrap">
-          <table>
+          <table class="ai-work-table">
             <thead><tr><th>Area</th><th>Work and tasks completed with AI</th></tr></thead>
             <tbody>
-              <tr><td>Kubernetes and observability</td><td>Built diagnostic tooling, structured RCA workflows, scoped queries and exportable reports.</td></tr>
-              <tr><td>Cloud cost analysis</td><td>Collected and reconciled cost history, inventory and utilization evidence, then produced guarded decision options.</td></tr>
-              <tr><td>Pipeline support</td><td>Investigated deployment failures, traced configuration ownership and validated targeted fixes and rollback approaches.</td></tr>
-              <tr><td>Recovery readiness</td><td>Interpreted control evidence, separated format changes from infrastructure changes and documented recovery findings.</td></tr>
-              <tr><td>Automation</td><td>Developed onboarding preflight and guided operational steps while retaining human approval controls.</td></tr>
-              <tr><td>Performance documentation</td><td>Consolidated technical evidence into performance comments, milestones and this public-safe portfolio.</td></tr>
+              <tr><td>Disaster recovery &amp; IaC</td><td>Developed the Azure disaster-recovery plan with Terraform; prepared DR environments for OneEmbark and Embark UAT; reviewed access and permissions for the supporting IaC repositories.</td></tr>
+              <tr><td>Networking &amp; edge</td><td>Assessed Azure CDN replacement options and the CDN-to-Front Door approach; reviewed ingress routing, AKS service exposure and OneEmbark endpoint mappings.</td></tr>
+              <tr><td>Pipelines &amp; release troubleshooting</td><td>Investigated build, release and Helm deployment failures; analyzed Azure SQL deployment errors and gateway timeouts; supported pipeline-stage updates, service connections and credential rotation.</td></tr>
+              <tr><td>Automation &amp; scripting</td><td>Created support for Octopus redeployment, tenant variables, evidence reports, automated testing pipelines and SQL password-rotation workflows.</td></tr>
+              <tr><td>Monitoring &amp; observability</td><td>Built Datadog monitors, dashboards, notebooks and runbooks; developed a OneEmbark Kubernetes RCA workflow and supported scoped APM and log investigations.</td></tr>
+              <tr><td>AI tooling &amp; MCP</td><td>Configured Azure DevOps, Octopus Deploy, Draw.io and Datadog MCP integrations; created reusable Copilot instructions, skills and agent-assisted operational workflows.</td></tr>
+              <tr><td>Documentation &amp; diagrams</td><td>Produced architecture diagrams, runbooks, goal plans, a shareable goals tracker and evidence-backed performance documentation.</td></tr>
+              <tr><td>Ticket work &amp; access reviews</td><td>Reviewed and updated Azure DevOps and RCA tickets; supported access requests, legacy-account audits, certificate renewal, staging processes and role reviews.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="note">Tools included GitHub Copilot CLI and approved integrations used for scoped evidence gathering. Confidential identifiers, internal links and credentials are excluded.</p>
+        <p class="note">Token counts represent model input and output totals across the recorded sessions. Tools included GitHub Copilot CLI with approved Azure, Azure DevOps, Octopus Deploy, Draw.io and Datadog MCP integrations.</p>
       </section>
     </div>
   </main>
